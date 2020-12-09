@@ -8,5 +8,6 @@ Input:
    ¿Eres un estudiante o un profesor? estudiante
    Digite el valor del producto 12000
    Digite el código del producto 076
+   Digite la cantidad de unidades 2
 Output:
-El estudiante con cédula 1006101275, debe pagar $6000.0 por el producto 076
+El estudiante con cédula 1006101275, debe pagar $12000.0 por el producto 076
